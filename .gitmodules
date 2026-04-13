@@ -1,0 +1,11 @@
+[submodule "daniel-txt/themes/diary"]
+	path = daniel-txt/themes/diary
+	url = https://github.com/AmazingRise/hugo-theme-diary.git
+[submodule "daniel-txt/public0"]
+	path = daniel-txt/public0
+	url = https://github.com/ramz-daniel/daniel-txt.github.io.git
+	branch = main
+[submodule "daniel-txt/public"]
+	path = daniel-txt/public
+	url = https://github.com/ramz-daniel/daniel-txt.github.io.git
+	branch = main
