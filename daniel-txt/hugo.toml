@@ -3,7 +3,7 @@ DefaultContentLanguage = "en" # Theme's display language, supports: en, fr, zh, 
 languageCode = "en-us"
 title = "Daniel Blog"
 copyright = "This is a customized copyright."
-theme = "Diary"
+theme = "diary"
 
 # Generate sitemap in the public folder
 [sitemap]
